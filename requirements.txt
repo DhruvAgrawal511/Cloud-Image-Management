@@ -1,0 +1,9 @@
+flask
+flask-login
+boto3
+face_recognition
+Pillow
+opencv-python
+numpy
+pycryptodome
+werkzeug
